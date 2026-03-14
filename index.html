@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Soccer Arcade 16-bit</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <header>
+        <h1>Soccer Arcade 16-bit</h1>
+        <p class="subtitle">Inspirado na jogabilidade rápida e no estilo visual clássico de futebol arcade.</p>
+      </header>
+
+      <section class="hud" aria-label="placar e status">
+        <div id="score">AZUL 0 x 0 VERMELHO</div>
+        <div id="timer">Tempo: 90</div>
+      </section>
+
+      <canvas id="game" width="960" height="540" aria-label="campo de futebol em pixel art"></canvas>
+
+      <section class="controls">
+        <h2>Controles</h2>
+        <ul>
+          <li><kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd>: mover</li>
+          <li><kbd>Z</kbd>: chute forte</li>
+          <li><kbd>X</kbd>: passe/chute rasteiro</li>
+          <li><kbd>Shift</kbd>: corrida</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
